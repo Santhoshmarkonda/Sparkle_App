@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional: smooth scrolling when clicking #services, #calculator, #faq links */
+html {
+  scroll-behavior: smooth;
+}
